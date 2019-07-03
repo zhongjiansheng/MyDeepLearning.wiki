@@ -5,5 +5,9 @@
 * 解码器应恢复已编码特征的分辨率，以便预测保留细节
 * 为了保持实时处理速度，上采样过程必须尽可能简单
 * 梯度流应该在整个网络中得到提升，以支持从随机初始化开始的训练。
-1.1 基本构造快
+2. **Basic building blocks**
+* _Recognition encoder_：use ResNet-18 and MobileNet V2
+* _Upsampling decoder_: tow input **the low resolution features and the lateral features**
+
+3. Result
 * Result SwiftNetRN-18 delivers 75.5% MIoU and achieves 39.9Hz on 1024×2048 images on GTX1080Ti.
