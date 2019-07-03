@@ -8,6 +8,7 @@
 2. **Basic building blocks**
 * _Recognition encoder_：use ResNet-18 and MobileNet V2
 * _Upsampling decoder_: tow input **the low resolution features and the lateral features**
+![upsampling](image/1.png)
 
 3. Result
 * Result SwiftNetRN-18 delivers 75.5% MIoU and achieves 39.9Hz on 1024×2048 images on GTX1080Ti.
