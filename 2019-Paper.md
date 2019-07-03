@@ -11,7 +11,7 @@
 ![upsampling](image/1.png)
 * _Module for increasing the receptive field_:use **a simplified version of the pyramid pooling module from PSPNet**
 3. **Single scale model**
-![Single scale model](images/2.png)
+![Single scale model](image/2.png)
 
 3. **Result**
 * Result SwiftNetRN-18 delivers 75.5% MIoU and achieves 39.9Hz on 1024×2048 images on GTX1080Ti.
